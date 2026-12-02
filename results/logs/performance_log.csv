@@ -146,3 +146,10 @@ timestamp,step,runtime_s,peak_python_mb,peak_arrow_mb,details
 2026-10-26T16:46:05,betweenness_approx,0.248,0.2,216.1,k=50
 2026-10-26T16:46:06,betweenness_approx,0.505,0.2,216.1,k=100
 2026-10-26T16:46:07,betweenness_approx,1.022,0.2,216.1,k=200
+2026-12-02T15:54:12,louvain_20_seeds,5.438,1.6,0.3,airports=343
+2026-12-02T15:54:48,betweenness,10.408,0.3,216.1,airports=343
+2026-12-02T15:54:56,betweenness_exact,7.559,0.2,216.1,airports=343
+2026-12-02T15:54:57,betweenness_approx,0.754,0.2,216.1,k=25
+2026-12-02T15:54:58,betweenness_approx,1.228,0.2,216.1,k=50
+2026-12-02T15:55:01,betweenness_approx,3.015,0.2,216.1,k=100
+2026-12-02T15:55:07,betweenness_approx,6.353,0.2,216.1,k=200

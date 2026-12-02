@@ -64,7 +64,7 @@ ComputationalTools/
 
 ## Setup
 
-Requires Python 3.10 or newer.
+Tested with Python 3.12.
 
 **Windows (PowerShell):**
 ```powershell
